@@ -7,21 +7,21 @@ class ListNode:
 		self.val = val
 		self.next = next
 
-	class Solution:
-		def hasCycle(self, head: Optional['ListNode']) -> bool:
-			visited_node = set()
+class Solution:
+	def hasCycle(self, head: Optional['ListNode']) -> bool:
+		visited_node = set()
 
-			current_node = head
-			while current_node is not None:
-				if current_node in visited_node:
-					return True
+		current_node = head
+		while current_node is not None:
+			if current_node in visited_node:
+				return True
 
-				visited_node.add(current_node)
-				current_node = current_node.next
+			visited_node.add(current_node)
+			current_node = current_node.next
 
-			return False
+		return False
 
-solution = ListNode.Solution()
+solution = Solution()
 
 node1 = ListNode(10)
 node2 = ListNode(20)
